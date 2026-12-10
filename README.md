@@ -59,7 +59,7 @@ Advertise client address for this host
 #### Default value
 
 ```YAML
-etcd_advertise_client_address: '{{ ansible_facts['default_ipv4'].address }}'
+etcd_advertise_client_address: "{{ ansible_facts['default_ipv4'].address }}"
 ```
 
 ### etcd_advertise_peer_address
@@ -69,7 +69,7 @@ Advertise peer address for this host
 #### Default value
 
 ```YAML
-etcd_advertise_peer_address: '{{ ansible_facts['default_ipv4'].address }}'
+etcd_advertise_peer_address: "{{ ansible_facts['default_ipv4'].address }}"
 ```
 
 ### etcd_client_address
